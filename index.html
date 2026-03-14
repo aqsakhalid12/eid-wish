@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+    />
+    <meta name="theme-color" content="#020c1b" />
+    <title>Eid wish from Aqsa!</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome (star / moon icons only — no emoji) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--LAYER 0 — SKY  (fixed backdrop: stars + clouds)-->
+    <div id="sky" aria-hidden="true">
+      <div id="stars-container"></div>
+
+      <!-- Cloud 1 -->
+      <div class="cloud cloud-1">
+        <svg viewBox="0 0 300 90" xmlns="http://www.w3.org/2000/svg">
+          <ellipse
+            cx="150"
+            cy="70"
+            rx="130"
+            ry="28"
+            fill="rgba(120,100,180,0.13)"
+          />
+          <ellipse
+            cx="100"
+            cy="56"
+            rx="70"
+            ry="32"
+            fill="rgba(120,100,180,0.11)"
+          />
+          <ellipse
+            cx="195"
+            cy="54"
+            rx="75"
+            ry="34"
+            fill="rgba(120,100,180,0.11)"
+          />
+          <ellipse
+            cx="150"
+            cy="45"
+            rx="60"
+            ry="28"
+            fill="rgba(140,120,200,0.09)"
+          />
+        </svg>
+      </div>
+
+      <!-- Cloud 2 -->
+      <div class="cloud cloud-2">
+        <svg viewBox="0 0 240 75" xmlns="http://www.w3.org/2000/svg">
+          <ellipse
+            cx="120"
+            cy="58"
+            rx="110"
+            ry="22"
+            fill="rgba(100,80,160,0.14)"
+          />
+          <ellipse
+            cx="80"
+            cy="46"
+            rx="60"
+            ry="28"
+            fill="rgba(100,80,160,0.11)"
+          />
+          <ellipse
+            cx="160"
+            cy="44"
+            rx="65"
+            ry="29"
+            fill="rgba(100,80,160,0.11)"
+          />
+        </svg>
+      </div>
+
+      <!-- Cloud 3 -->
+      <div class="cloud cloud-3">
+        <svg viewBox="0 0 260 80" xmlns="http://www.w3.org/2000/svg">
+          <ellipse
+            cx="130"
+            cy="60"
+            rx="120"
+            ry="26"
+            fill="rgba(80,60,140,0.12)"
+          />
+          <ellipse
+            cx="85"
+            cy="48"
+            rx="66"
+            ry="30"
+            fill="rgba(80,60,140,0.10)"
+          />
+          <ellipse
+            cx="175"
+            cy="46"
+            rx="68"
+            ry="31"
+            fill="rgba(80,60,140,0.10)"
+          />
+          <ellipse
+            cx="130"
+            cy="38"
+            rx="52"
+            ry="25"
+            fill="rgba(100,80,160,0.09)"
+          />
+        </svg>
+      </div>
+    </div>
+
+    <!-- LAYER 1 — LANTERNS  (corner decorations) -->
+
+    <div class="lantern lantern-l" aria-hidden="true">
+      <svg viewBox="0 0 54 100" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffb300" />
+            <stop offset="100%" stop-color="#e65c00" />
+          </linearGradient>
+        </defs>
+        <line
+          x1="27"
+          y1="0"
+          x2="27"
+          y2="12"
+          stroke="#c9a000"
+          stroke-width="2.5"
+        />
+        <circle cx="27" cy="12" r="5" fill="#ffd700" />
+        <path
+          d="M7 22 Q4 54 7 78 Q27 90 47 78 Q50 54 47 22 Z"
+          fill="url(#lg1)"
+          opacity="0.88"
+        />
+        <rect x="8" y="18" width="38" height="7" rx="3.5" fill="#ffd700" />
+        <rect x="8" y="74" width="38" height="7" rx="3.5" fill="#ffd700" />
+        <line
+          x1="16"
+          y1="25"
+          x2="13"
+          y2="74"
+          stroke="#ffd70040"
+          stroke-width="1.5"
+        />
+        <line
+          x1="27"
+          y1="25"
+          x2="27"
+          y2="74"
+          stroke="#ffd70040"
+          stroke-width="1.5"
+        />
+        <line
+          x1="38"
+          y1="25"
+          x2="41"
+          y2="74"
+          stroke="#ffd70040"
+          stroke-width="1.5"
+        />
+        <ellipse cx="27" cy="64" rx="9" ry="9" fill="#fff8d0" opacity="0.4" />
+        <line
+          x1="21"
+          y1="81"
+          x2="18"
+          y2="100"
+          stroke="#ffd700"
+          stroke-width="2"
+        />
+        <line
+          x1="33"
+          y1="81"
+          x2="36"
+          y2="100"
+          stroke="#ffd700"
+          stroke-width="2"
+        />
+      </svg>
+    </div>
+
+    <div class="lantern lantern-r" aria-hidden="true">
+      <svg viewBox="0 0 54 100" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="lg2" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#00d2ff" />
+            <stop offset="100%" stop-color="#004e92" />
+          </linearGradient>
+        </defs>
+        <line
+          x1="27"
+          y1="0"
+          x2="27"
+          y2="12"
+          stroke="#c9a000"
+          stroke-width="2.5"
+        />
+        <circle cx="27" cy="12" r="5" fill="#ffd700" />
+        <path
+          d="M7 22 Q4 54 7 78 Q27 90 47 78 Q50 54 47 22 Z"
+          fill="url(#lg2)"
+          opacity="0.88"
+        />
+        <rect x="8" y="18" width="38" height="7" rx="3.5" fill="#90e0ef" />
+        <rect x="8" y="74" width="38" height="7" rx="3.5" fill="#90e0ef" />
+        <line
+          x1="16"
+          y1="25"
+          x2="13"
+          y2="74"
+          stroke="#90e0ef40"
+          stroke-width="1.5"
+        />
+        <line
+          x1="27"
+          y1="25"
+          x2="27"
+          y2="74"
+          stroke="#90e0ef40"
+          stroke-width="1.5"
+        />
+        <line
+          x1="38"
+          y1="25"
+          x2="41"
+          y2="74"
+          stroke="#90e0ef40"
+          stroke-width="1.5"
+        />
+        <ellipse cx="27" cy="64" rx="9" ry="9" fill="#caf0f8" opacity="0.35" />
+        <line
+          x1="21"
+          y1="81"
+          x2="18"
+          y2="100"
+          stroke="#90e0ef"
+          stroke-width="2"
+        />
+        <line
+          x1="33"
+          y1="81"
+          x2="36"
+          y2="100"
+          stroke="#90e0ef"
+          stroke-width="2"
+        />
+      </svg>
+    </div>
+
+    <!-- LAYER 2 — MOON  (SVG crescent, rises from bottom) -->
+
+    <div id="moon-wrap" aria-label="Crescent moon rising">
+      <svg
+        id="moon-svg"
+        viewBox="0 0 140 140"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <radialGradient id="moonG" cx="38%" cy="36%" r="62%">
+            <stop offset="0%" stop-color="#fffde7" />
+            <stop offset="55%" stop-color="#ffe082" />
+            <stop offset="100%" stop-color="#f9a825" />
+          </radialGradient>
+          <filter id="moonGlow" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="8" result="blur" />
+            <feMerge>
+              <feMergeNode in="blur" />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
+          <mask id="cMask">
+            <circle cx="70" cy="70" r="56" fill="white" />
+            <circle cx="93" cy="60" r="47" fill="black" />
+          </mask>
+        </defs>
+        <!-- Outer glow halos -->
+        <circle
+          cx="70"
+          cy="70"
+          r="64"
+          fill="rgba(255,224,64,0.10)"
+          filter="url(#moonGlow)"
+        />
+        <circle
+          cx="70"
+          cy="70"
+          r="58"
+          fill="rgba(255,210,50,0.08)"
+          filter="url(#moonGlow)"
+        />
+        <!-- Crescent -->
+        <circle
+          cx="70"
+          cy="70"
+          r="56"
+          fill="url(#moonG)"
+          mask="url(#cMask)"
+          filter="url(#moonGlow)"
+        />
+        <!-- Star companion -->
+        <polygon
+          points="108,38 110,44 116,44 111,48 113,54 108,50 103,54 105,48 100,44 106,44"
+          fill="#ffe082"
+          opacity="0.9"
+          filter="url(#moonGlow)"
+        />
+      </svg>
+      <!-- Ripple rings on rise -->
+      <div class="moon-ring ring-1"></div>
+      <div class="moon-ring ring-2"></div>
+    </div>
+
+    <!-- LAYER 3 — MAIN CONTENT  (scroll container) -->
+
+    <main id="main-content">
+      <!-- EID TEXT -->
+      <div id="eid-text" aria-live="polite">
+        <div class="eid-ornament eid-ornament-l" aria-hidden="true">
+          <svg viewBox="0 0 60 20" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M0 10 Q15 2 30 10 Q45 18 60 10"
+              stroke="#ffd700"
+              stroke-width="1.5"
+              fill="none"
+              opacity="0.6"
+            />
+            <circle cx="0" cy="10" r="2.5" fill="#ffd700" opacity="0.7" />
+            <circle cx="30" cy="10" r="2" fill="#ffd700" opacity="0.6" />
+            <circle cx="60" cy="10" r="2.5" fill="#ffd700" opacity="0.7" />
+          </svg>
+        </div>
+        <h1 id="eid-heading">Eid Mubarak!</h1>
+        <p id="eid-sub">Have a safe and joyful celebration with your family.</p>
+        <div class="eid-ornament eid-ornament-r" aria-hidden="true">
+          <svg viewBox="0 0 60 20" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M0 10 Q15 18 30 10 Q45 2 60 10"
+              stroke="#ffd700"
+              stroke-width="1.5"
+              fill="none"
+              opacity="0.6"
+            />
+            <circle cx="0" cy="10" r="2.5" fill="#ffd700" opacity="0.7" />
+            <circle cx="30" cy="10" r="2" fill="#ffd700" opacity="0.6" />
+            <circle cx="60" cy="10" r="2.5" fill="#ffd700" opacity="0.7" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- ENVELOPE SCENE -->
+      <section id="envelope-scene" aria-label="Eidi Envelope">
+        <!-- Dollar notes fan — created by JS, positioned here -->
+        <div id="notes-fan" aria-live="polite"></div>
+
+        <!-- Envelope wrapper (perspective parent) -->
+        <div id="env-perspective">
+          <div
+            id="envelope"
+            class="state-closed"
+            role="button"
+            tabindex="0"
+            aria-label="Tap to open Eidi envelope"
+          >
+            <!-- Interior revealed after open -->
+            <div id="env-interior">
+              <svg viewBox="0 0 260 170" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="intG" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#fdf6e3" />
+                    <stop offset="100%" stop-color="#f5e6c8" />
+                  </linearGradient>
+                </defs>
+                <rect width="260" height="170" fill="url(#intG)" />
+                <!-- Lining lines -->
+                <line
+                  x1="0"
+                  y1="0"
+                  x2="130"
+                  y2="170"
+                  stroke="#e8d5a3"
+                  stroke-width="1"
+                  opacity="0.5"
+                />
+                <line
+                  x1="260"
+                  y1="0"
+                  x2="130"
+                  y2="170"
+                  stroke="#e8d5a3"
+                  stroke-width="1"
+                  opacity="0.5"
+                />
+                <line
+                  x1="0"
+                  y1="0"
+                  x2="260"
+                  y2="0"
+                  stroke="#c9a84c"
+                  stroke-width="1.5"
+                  opacity="0.4"
+                />
+                <!-- Center diamond -->
+                <polygon
+                  points="130,60 155,85 130,110 105,85"
+                  fill="none"
+                  stroke="#c9a84c"
+                  stroke-width="1.2"
+                  opacity="0.5"
+                />
+                <circle cx="130" cy="85" r="6" fill="#c9a84c" opacity="0.4" />
+              </svg>
+            </div>
+
+            <!-- Body of envelope -->
+            <div id="env-body">
+              <!-- Bottom-left fold triangle -->
+              <div class="env-bl-fold"></div>
+              <!-- Bottom-right fold triangle -->
+              <div class="env-br-fold"></div>
+              <!-- Islamic geometric SVG pattern overlay -->
+              <svg
+                class="env-pattern"
+                viewBox="0 0 260 160"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <!-- Center 8-pointed star motif -->
+                <g transform="translate(130,80)" opacity="0.22">
+                  <polygon
+                    points="0,-36 8,-8 36,0 8,8 0,36 -8,8 -36,0 -8,-8"
+                    fill="none"
+                    stroke="#ffd700"
+                    stroke-width="1.2"
+                  />
+                  <polygon
+                    points="0,-26 7,-7 26,0 7,7 0,26 -7,7 -26,0 -7,-7"
+                    fill="none"
+                    stroke="#ffd700"
+                    stroke-width="0.8"
+                  />
+                  <circle cx="0" cy="0" r="8" fill="#ffd700" opacity="0.4" />
+                </g>
+                <!-- Corner stars -->
+                <g transform="translate(24,24)" opacity="0.18">
+                  <polygon
+                    points="0,-14 3,-3 14,0 3,3 0,14 -3,3 -14,0 -3,-3"
+                    fill="#ffd700"
+                    stroke="#ffd700"
+                    stroke-width="0.5"
+                  />
+                </g>
+                <g transform="translate(236,24)" opacity="0.18">
+                  <polygon
+                    points="0,-14 3,-3 14,0 3,3 0,14 -3,3 -14,0 -3,-3"
+                    fill="#ffd700"
+                    stroke="#ffd700"
+                    stroke-width="0.5"
+                  />
+                </g>
+                <g transform="translate(24,136)" opacity="0.18">
+                  <polygon
+                    points="0,-14 3,-3 14,0 3,3 0,14 -3,3 -14,0 -3,-3"
+                    fill="#ffd700"
+                    stroke="#ffd700"
+                    stroke-width="0.5"
+                  />
+                </g>
+                <g transform="translate(236,136)" opacity="0.18">
+                  <polygon
+                    points="0,-14 3,-3 14,0 3,3 0,14 -3,3 -14,0 -3,-3"
+                    fill="#ffd700"
+                    stroke="#ffd700"
+                    stroke-width="0.5"
+                  />
+                </g>
+                <!-- Border line -->
+                <rect
+                  x="8"
+                  y="8"
+                  width="244"
+                  height="144"
+                  rx="2"
+                  fill="none"
+                  stroke="#ffd700"
+                  stroke-width="0.8"
+                  opacity="0.3"
+                />
+              </svg>
+              <!-- Seal / crest with crescent -->
+              <div id="env-seal" aria-hidden="true">
+                <svg viewBox="0 0 70 70" xmlns="http://www.w3.org/2000/svg">
+                  <circle
+                    cx="35"
+                    cy="35"
+                    r="32"
+                    fill="none"
+                    stroke="#ffd700"
+                    stroke-width="1.5"
+                    opacity="0.7"
+                  />
+                  <circle
+                    cx="35"
+                    cy="35"
+                    r="26"
+                    fill="rgba(0,80,40,0.5)"
+                    stroke="#ffd700"
+                    stroke-width="1"
+                    opacity="0.6"
+                  />
+                  <!-- Crescent -->
+                  <mask id="sm">
+                    <circle cx="35" cy="35" r="16" fill="white" />
+                    <circle cx="42" cy="31" r="13" fill="black" />
+                  </mask>
+                  <circle
+                    cx="35"
+                    cy="35"
+                    r="16"
+                    fill="#ffd700"
+                    mask="url(#sm)"
+                    opacity="0.9"
+                  />
+                  <!-- Small star -->
+                  <polygon
+                    points="49,23 50.5,27.5 55,27.5 51.5,30 53,34.5 49,32 45,34.5 46.5,30 43,27.5 47.5,27.5"
+                    fill="#ffd700"
+                    opacity="0.85"
+                  />
+                </svg>
+              </div>
+              <!-- EIDI text label -->
+              <div id="env-label">Eidi</div>
+            </div>
+
+            <!-- Top flap (3D rotates on open) -->
+            <div id="env-flap-group">
+              <!-- Front face of flap (visible when closed) -->
+              <div id="env-flap-front">
+                <svg
+                  viewBox="0 0 260 130"
+                  xmlns="http://www.w3.org/2000/svg"
+                  preserveAspectRatio="none"
+                >
+                  <polygon points="0,0 260,0 130,110" fill="#0c6b35" />
+                  <!-- Gold border on flap -->
+                  <polyline
+                    points="0,0 130,110 260,0"
+                    fill="none"
+                    stroke="#ffd700"
+                    stroke-width="1.8"
+                    opacity="0.5"
+                  />
+                  <!-- Flap diamond ornament -->
+                  <g transform="translate(130,40)" opacity="0.5">
+                    <polygon
+                      points="0,-18 4,-4 18,0 4,4 0,18 -4,4 -18,0 -4,-4"
+                      fill="none"
+                      stroke="#ffd700"
+                      stroke-width="1.2"
+                    />
+                    <circle cx="0" cy="0" r="4" fill="#ffd700" />
+                  </g>
+                </svg>
+              </div>
+              <!-- Back face of flap (visible after 180° flip) -->
+              <div id="env-flap-back">
+                <svg
+                  viewBox="0 0 260 130"
+                  xmlns="http://www.w3.org/2000/svg"
+                  preserveAspectRatio="none"
+                >
+                  <polygon points="0,0 260,0 130,110" fill="#e8d5a3" />
+                  <polyline
+                    points="0,0 130,110 260,0"
+                    fill="none"
+                    stroke="#c9a84c"
+                    stroke-width="1.5"
+                    opacity="0.4"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <!-- /#envelope -->
+        </div>
+        <!-- /#env-perspective -->
+
+        <!-- Hint text under envelope -->
+        <p id="env-hint" aria-live="polite">Tap the envelope for your Eidi</p>
+
+        <!-- Funny message card (hidden until 5th tap) -->
+        <div id="funny-card" aria-live="assertive">
+          <div class="funny-icon" aria-hidden="true">
+            <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+              <circle
+                cx="40"
+                cy="40"
+                r="36"
+                fill="#ffd700"
+                stroke="#c9a000"
+                stroke-width="2"
+              />
+              <!-- Eyes (X shape — crying/overwhelmed) -->
+              <line
+                x1="25"
+                y1="28"
+                x2="33"
+                y2="36"
+                stroke="#333"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <line
+                x1="33"
+                y1="28"
+                x2="25"
+                y2="36"
+                stroke="#333"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <line
+                x1="47"
+                y1="28"
+                x2="55"
+                y2="36"
+                stroke="#333"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <line
+                x1="55"
+                y1="28"
+                x2="47"
+                y2="36"
+                stroke="#333"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <!-- Wide open shocked mouth -->
+              <ellipse cx="40" cy="55" rx="14" ry="10" fill="#333" />
+              <ellipse cx="40" cy="52" rx="10" ry="5" fill="#e05050" />
+
+              <path
+                d="M62 20 Q65 14 68 20 Q68 26 62 24 Z"
+                fill="#87ceeb"
+                opacity="0.9"
+              />
+              <!-- Tears -->
+              <path
+                d="M27 38 Q25 44 28 46"
+                stroke="#87ceeb"
+                stroke-width="2.5"
+                fill="none"
+                stroke-linecap="round"
+              />
+              <path
+                d="M53 38 Q55 44 52 46"
+                stroke="#87ceeb"
+                stroke-width="2.5"
+                fill="none"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+          <p id="funny-text"></p>
+          <button id="reset-btn" aria-label="Play the Eidi surprise again">
+            <i class="fa-solid fa-rotate-right"></i> Play Again
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
